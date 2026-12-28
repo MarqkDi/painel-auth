@@ -146,7 +146,7 @@ export function Component({ onSubmit }: SignInCardProps) {
                 className="mx-auto mb-4 flex size-11 items-center justify-center rounded-full border border-white/15 bg-white/5 text-lg font-bold"
                 aria-hidden="true"
               >
-                P
+                M
               </motion.div>
               <h1 className="text-xl font-semibold tracking-tight">
                 Bem-vindo de volta
